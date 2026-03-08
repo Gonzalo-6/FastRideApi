@@ -1,23 +1,20 @@
 {
-  "name": "fastrideapi",
+"name": "fastride-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "API serverless para FastRide",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Gonzalo-6/FastRideApi.git"
+    "dev": "nodemon api/calculate-fare.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/Gonzalo-6/FastRideApi/issues"
-  },
-  "homepage": "https://github.com/Gonzalo-6/FastRideApi#readme",
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "dotenv": "^16.0.3"
   }
 }
